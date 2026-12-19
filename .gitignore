@@ -1,0 +1,9 @@
+result*
+site/
+state/
+docs/
+labs/*
+!labs/hermes-dev
+!labs/hermes-dev/**
+!labs/hermes-e2e
+!labs/hermes-e2e/**
